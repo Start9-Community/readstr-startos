@@ -1,18 +1,13 @@
 import { IMPOSSIBLE, VersionInfo } from '@start9labs/start-sdk'
 
 export const current = VersionInfo.of({
-  version: '0.1.0:14',
+  version: '0.1.0:15',
   releaseNotes: {
-    en_US:
-      'Categories, tags and category colors from your synced subscription list now apply to feeds you already follow, without undoing changes you made here. Renaming, recoloring or deleting a category in Settings now syncs to your other devices. Read status can sync over Nostr when you turn it on, including for feeds you add later, and unreachable relays are dropped. Resubscribing to a feed you removed brings it back. Connections that send a request too slowly are now closed after 30 seconds instead of five minutes, so slow or stalled clients can no longer tie up the server. The server also refuses unexpected kinds of input it cannot check, instead of passing them along.',
-    es_ES:
-      'Las categorías, etiquetas y colores de categoría de tu lista de suscripciones sincronizada ahora se aplican a los feeds que ya sigues, sin deshacer los cambios que hiciste aquí. Cambiar el nombre, el color o eliminar una categoría en Ajustes ahora se sincroniza con tus otros dispositivos. El estado de lectura puede sincronizarse por Nostr si lo activas, también para los feeds que añadas después, y se descartan los relays inaccesibles. Volver a suscribirte a un feed que eliminaste lo recupera. Las conexiones que envían una solicitud demasiado despacio ahora se cierran a los 30 segundos en lugar de a los cinco minutos, así que los clientes lentos o bloqueados ya no pueden acaparar el servidor. El servidor también rechaza tipos de entrada inesperados que no puede comprobar, en lugar de dejarlos pasar.',
-    de_DE:
-      'Kategorien, Tags und Kategoriefarben aus deiner synchronisierten Abo-Liste gelten jetzt auch für Feeds, denen du bereits folgst, ohne deine Änderungen hier rückgängig zu machen. Umbenennen, Umfärben oder Löschen einer Kategorie in den Einstellungen wird jetzt mit deinen anderen Geräten synchronisiert. Der Lesestatus kann über Nostr synchronisiert werden, wenn du es einschaltest, auch für später hinzugefügte Feeds, und nicht erreichbare Relays werden entfernt. Wer einen entfernten Feed erneut abonniert, bekommt ihn zurück. Verbindungen, die eine Anfrage zu langsam senden, werden jetzt nach 30 Sekunden statt nach fünf Minuten geschlossen, sodass langsame oder hängende Clients den Server nicht mehr blockieren können. Außerdem lehnt der Server unerwartete Eingabearten ab, die er nicht prüfen kann, statt sie weiterzureichen.',
-    pl_PL:
-      'Kategorie, tagi i kolory kategorii z synchronizowanej listy subskrypcji są teraz stosowane także do kanałów, które już obserwujesz, bez cofania zmian wprowadzonych tutaj. Zmiana nazwy, koloru lub usunięcie kategorii w Ustawieniach jest teraz synchronizowane z Twoimi innymi urządzeniami. Stan przeczytania może być synchronizowany przez Nostr po włączeniu, również dla kanałów dodanych później, a nieosiągalne przekaźniki są pomijane. Ponowna subskrypcja usuniętego kanału przywraca go. Połączenia, które wysyłają żądanie zbyt wolno, są teraz zamykane po 30 sekundach zamiast po pięciu minutach, więc wolni lub zawieszeni klienci nie mogą już blokować serwera. Serwer odrzuca też nieoczekiwane rodzaje danych wejściowych, których nie potrafi sprawdzić, zamiast je przepuszczać.',
-    fr_FR:
-      'Les catégories, tags et couleurs de catégorie de votre liste d’abonnements synchronisée s’appliquent désormais aux flux que vous suivez déjà, sans annuler les modifications faites ici. Renommer, recolorer ou supprimer une catégorie dans les Réglages se synchronise maintenant avec vos autres appareils. L’état de lecture peut se synchroniser via Nostr si vous l’activez, y compris pour les flux ajoutés plus tard, et les relais injoignables sont écartés. Se réabonner à un flux supprimé le fait revenir. Les connexions qui envoient une requête trop lentement sont désormais fermées au bout de 30 secondes au lieu de cinq minutes, si bien que les clients lents ou bloqués ne peuvent plus accaparer le serveur. Le serveur refuse aussi les types d’entrée inattendus qu’il ne peut pas vérifier, au lieu de les laisser passer.',
+    en_US: 'Maintenance release with no user-facing changes.',
+    es_ES: 'Versión de mantenimiento sin cambios visibles para el usuario.',
+    de_DE: 'Wartungsversion ohne für Nutzer sichtbare Änderungen.',
+    pl_PL: 'Wydanie konserwacyjne bez zmian widocznych dla użytkownika.',
+    fr_FR: 'Version de maintenance sans changement visible pour l’utilisateur.',
   },
   migrations: {
     up: async ({ effects }) => {},
